@@ -1,0 +1,83 @@
+[
+  {
+    "product_name": "Maggi 2-Minute Noodles - Masala",
+    "ingredients_of_concern": "Flavour enhancer INS 635 (amount not stated); colour INS 150d (amount not stated); humectant INS 451(i) (amount not stated); thickeners INS 508, 412 (amounts not stated)",
+    "cows_milk": "May contain",
+    "eggs": "Not declared",
+    "peanuts": "Contains (groundnut protein)",
+    "tree_nuts": "Unspecified nut on label; groundnut ingredient is peanut, not tree nut",
+    "shellfish": "Not declared"
+  },
+  {
+    "product_name": "Sunfeast YiPPee! Pasta Treat - Cheese",
+    "ingredients_of_concern": "Flavour enhancers INS 627, 631 (amounts not stated); anticaking agent INS 551 (amount not stated); acidity regulator INS 330 (amount not stated)",
+    "cows_milk": "Contains",
+    "eggs": "Not declared",
+    "peanuts": "Not declared",
+    "tree_nuts": "May contain unspecified nut (tree-nut status unclear)",
+    "shellfish": "Not declared"
+  },
+  {
+    "product_name": "Britannia Milk Bikis Biscuits (Zero Maida)",
+    "ingredients_of_concern": "Dough conditioner INS 223 (amount not stated); emulsifier INS 322(i) (amount not stated); raising agents INS 503(ii), 500(ii), 341(i) (amounts not stated)",
+    "cows_milk": "Contains",
+    "eggs": "Not declared",
+    "peanuts": "Not declared",
+    "tree_nuts": "Not declared",
+    "shellfish": "Not declared"
+  },
+  {
+    "product_name": "Britannia NutriChoice Digestive High Fibre",
+    "ingredients_of_concern": "Dough conditioner INS 223 (amount not stated); emulsifiers INS 322(i), 471 (amounts not stated); raising agents INS 503(ii), 500(ii) (amounts not stated)",
+    "cows_milk": "Contains",
+    "eggs": "Not declared",
+    "peanuts": "Not declared",
+    "tree_nuts": "Not declared",
+    "shellfish": "Not declared"
+  },
+  {
+    "product_name": "Lay's India's Magic Masala Potato Chips",
+    "ingredients_of_concern": "Antioxidant INS 319 (amount not stated); flavour enhancers INS 627, 631 (amounts not stated); colour INS 160c (amount not stated); acidity regulators INS 330, 296, 334 (amounts not stated)",
+    "cows_milk": "Not declared",
+    "eggs": "Not declared",
+    "peanuts": "Not declared",
+    "tree_nuts": "Not declared",
+    "shellfish": "Not declared"
+  },
+  {
+    "product_name": "Haldiram's Aloo Bhujia Sev",
+    "ingredients_of_concern": "Acidity regulator INS 330 (amount not stated); natural/nature-identical flavouring substances (amounts not stated)",
+    "cows_milk": "May contain",
+    "eggs": "Not declared",
+    "peanuts": "May contain",
+    "tree_nuts": "May contain",
+    "shellfish": "Not declared"
+  },
+  {
+    "product_name": "Crax Cheese Balls",
+    "ingredients_of_concern": "Flavour enhancer INS 635 (amount not stated); anticaking agent INS 551 (amount not stated); stabilisers INS 339(ii), 340(ii), 407 (amounts not stated); cheese solids (0.05%)",
+    "cows_milk": "Contains",
+    "eggs": "Not declared",
+    "peanuts": "Not declared",
+    "tree_nuts": "Not declared",
+    "shellfish": "Not declared"
+  },
+  {
+    "product_name": "Kellogg's Muesli Fruit, Nut & Seeds (12 in 1 Power Breakfast)",
+    "ingredients_of_concern": "Colours INS 140, 150d (amounts not stated); antioxidant INS 307b (amount not stated); almonds (3%); candied papaya (5%); candied cranberries (3.1%)",
+    "cows_milk": "May contain",
+    "eggs": "Not declared",
+    "peanuts": "Not declared",
+    "tree_nuts": "Contains almonds; may contain other tree nuts",
+    "shellfish": "Not declared"
+  },
+  {
+    "product_name": "Quaker Oats (Rolled Oats)",
+    "ingredients_of_concern": "No additives or restricted ingredients identified from the supplied ingredient list (rolled oats flakes only)",
+    "cows_milk": "Not declared",
+    "eggs": "Not declared",
+    "peanuts": "Not declared",
+    "tree_nuts": "Not declared",
+    "shellfish": "Not declared"
+  }
+]

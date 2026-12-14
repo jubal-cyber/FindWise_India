@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "FindWise India",
+    "slug": "findwise-india",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": false, "bundleIdentifier": "in.findwise.app" },
+    "android": { "package": "in.findwise.app", "permissions": ["CAMERA"] },
+    "plugins": [
+      [
+        "expo-camera",
+        { "cameraPermission": "FindWise uses the camera to scan product ingredient lists." }
+      ]
+    ]
+  }
+}
